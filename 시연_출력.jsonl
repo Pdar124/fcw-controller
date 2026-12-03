@@ -1,0 +1,44 @@
+{"seq":1,"kind":"CYCLE","timestamp_ms":100,"distance_m":57.0,"closing_speed_mps":10.0,"ttc_s":5.70,"judge_level":0,"reason":"TTC_SAFE","warning_level":0,"input_source":"SIMULATOR"}
+{"seq":2,"kind":"CYCLE","timestamp_ms":200,"distance_m":54.0,"closing_speed_mps":10.0,"ttc_s":5.40,"judge_level":0,"reason":"TTC_SAFE","warning_level":0,"input_source":"SIMULATOR"}
+{"seq":3,"kind":"CYCLE","timestamp_ms":300,"distance_m":51.0,"closing_speed_mps":10.0,"ttc_s":5.10,"judge_level":0,"reason":"TTC_SAFE","warning_level":0,"input_source":"SIMULATOR"}
+{"seq":4,"kind":"CYCLE","timestamp_ms":400,"distance_m":48.0,"closing_speed_mps":10.0,"ttc_s":4.80,"judge_level":0,"reason":"TTC_SAFE","warning_level":0,"input_source":"SIMULATOR"}
+{"seq":5,"kind":"CYCLE","timestamp_ms":500,"distance_m":45.0,"closing_speed_mps":10.0,"ttc_s":4.50,"judge_level":0,"reason":"TTC_SAFE","warning_level":0,"input_source":"SIMULATOR"}
+{"seq":6,"kind":"CYCLE","timestamp_ms":600,"distance_m":42.0,"closing_speed_mps":10.0,"ttc_s":4.20,"judge_level":0,"reason":"TTC_SAFE","warning_level":0,"input_source":"SIMULATOR"}
+{"seq":7,"kind":"CYCLE","timestamp_ms":700,"distance_m":39.0,"closing_speed_mps":10.0,"ttc_s":3.90,"judge_level":0,"reason":"TTC_SAFE","warning_level":0,"input_source":"SIMULATOR"}
+{"seq":8,"kind":"CYCLE","timestamp_ms":800,"distance_m":36.0,"closing_speed_mps":10.0,"ttc_s":3.60,"judge_level":0,"reason":"TTC_SAFE","warning_level":0,"input_source":"SIMULATOR"}
+{"seq":9,"kind":"CYCLE","timestamp_ms":900,"distance_m":33.0,"closing_speed_mps":10.0,"ttc_s":3.30,"judge_level":0,"reason":"TTC_SAFE","warning_level":0,"input_source":"SIMULATOR"}
+{"seq":10,"kind":"EVENT","timestamp_ms":1000,"event_type":"STATE_CHANGE","source":"F5","detail":"NORMAL->CAUTION TTC_WARNING"}
+{"seq":11,"kind":"CYCLE","timestamp_ms":1000,"distance_m":30.0,"closing_speed_mps":10.0,"ttc_s":3.00,"judge_level":1,"reason":"TTC_WARNING","warning_level":1,"input_source":"SIMULATOR"}
+{"seq":12,"kind":"CYCLE","timestamp_ms":1100,"distance_m":27.0,"closing_speed_mps":10.0,"ttc_s":2.70,"judge_level":1,"reason":"TTC_WARNING","warning_level":1,"input_source":"SIMULATOR"}
+{"seq":13,"kind":"CYCLE","timestamp_ms":1200,"distance_m":24.0,"closing_speed_mps":10.0,"ttc_s":2.40,"judge_level":1,"reason":"TTC_WARNING","warning_level":1,"input_source":"SIMULATOR"}
+{"seq":14,"kind":"CYCLE","timestamp_ms":1300,"distance_m":22.0,"closing_speed_mps":10.0,"ttc_s":2.20,"judge_level":1,"reason":"TTC_WARNING","warning_level":1,"input_source":"SIMULATOR"}
+{"seq":15,"kind":"CYCLE","timestamp_ms":1400,"distance_m":20.0,"closing_speed_mps":10.0,"ttc_s":2.00,"judge_level":1,"reason":"TTC_WARNING","warning_level":1,"input_source":"SIMULATOR"}
+{"seq":16,"kind":"CYCLE","timestamp_ms":1500,"distance_m":18.0,"closing_speed_mps":10.0,"ttc_s":1.80,"judge_level":1,"reason":"TTC_WARNING","warning_level":1,"input_source":"SIMULATOR"}
+{"seq":17,"kind":"CYCLE","timestamp_ms":1600,"distance_m":16.0,"closing_speed_mps":10.0,"ttc_s":1.60,"judge_level":1,"reason":"TTC_WARNING","warning_level":1,"input_source":"SIMULATOR"}
+{"seq":18,"kind":"EVENT","timestamp_ms":1700,"event_type":"STATE_CHANGE","source":"F5","detail":"CAUTION->DANGER TTC_CRITICAL"}
+{"seq":19,"kind":"CYCLE","timestamp_ms":1700,"distance_m":14.0,"closing_speed_mps":10.0,"ttc_s":1.40,"judge_level":2,"reason":"TTC_CRITICAL","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":20,"kind":"CYCLE","timestamp_ms":1800,"distance_m":17.0,"closing_speed_mps":10.0,"ttc_s":1.70,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":21,"kind":"CYCLE","timestamp_ms":1900,"distance_m":17.0,"closing_speed_mps":10.0,"ttc_s":1.70,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":22,"kind":"CYCLE","timestamp_ms":2000,"distance_m":17.0,"closing_speed_mps":10.0,"ttc_s":1.70,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":23,"kind":"CYCLE","timestamp_ms":2100,"distance_m":17.0,"closing_speed_mps":10.0,"ttc_s":1.70,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":24,"kind":"CYCLE","timestamp_ms":2200,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":25,"kind":"CYCLE","timestamp_ms":2300,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":26,"kind":"CYCLE","timestamp_ms":2400,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":27,"kind":"CYCLE","timestamp_ms":2500,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":28,"kind":"CYCLE","timestamp_ms":2600,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":29,"kind":"CYCLE","timestamp_ms":2700,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":30,"kind":"CYCLE","timestamp_ms":2800,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":31,"kind":"CYCLE","timestamp_ms":2900,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":32,"kind":"CYCLE","timestamp_ms":3000,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":33,"kind":"CYCLE","timestamp_ms":3100,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":2,"input_source":"SIMULATOR"}
+{"seq":34,"kind":"EVENT","timestamp_ms":3200,"event_type":"STATE_CHANGE","source":"F5","detail":"DANGER->CAUTION TTC_WARNING"}
+{"seq":35,"kind":"CYCLE","timestamp_ms":3200,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":1,"input_source":"SIMULATOR"}
+{"seq":36,"kind":"CYCLE","timestamp_ms":3300,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":1,"input_source":"SIMULATOR"}
+{"seq":37,"kind":"CYCLE","timestamp_ms":3400,"distance_m":19.0,"closing_speed_mps":10.0,"ttc_s":1.90,"judge_level":1,"reason":"TTC_WARNING","warning_level":1,"input_source":"SIMULATOR"}
+{"seq":38,"kind":"EVENT","timestamp_ms":4000,"event_type":"INPUT_MISSING","source":"F3","detail":"EXPIRED"}
+{"seq":39,"kind":"EVENT","timestamp_ms":4000,"event_type":"STATE_CHANGE","source":"F5","detail":"CAUTION->UNKNOWN INPUT_INVALID"}
+{"seq":40,"kind":"CYCLE","timestamp_ms":4000,"distance_m":null,"closing_speed_mps":null,"ttc_s":null,"judge_level":3,"reason":"INPUT_INVALID","warning_level":3,"input_source":"SIMULATOR"}
+{"seq":41,"kind":"CYCLE","timestamp_ms":4100,"distance_m":null,"closing_speed_mps":null,"ttc_s":null,"judge_level":3,"reason":"INPUT_INVALID","warning_level":3,"input_source":"SIMULATOR"}
+{"seq":42,"kind":"CYCLE","timestamp_ms":4200,"distance_m":null,"closing_speed_mps":null,"ttc_s":null,"judge_level":3,"reason":"INPUT_INVALID","warning_level":3,"input_source":"SIMULATOR"}
+{"seq":43,"kind":"EVENT","timestamp_ms":4300,"event_type":"STATE_CHANGE","source":"F5","detail":"UNKNOWN->NORMAL TTC_SAFE"}
+{"seq":44,"kind":"CYCLE","timestamp_ms":4300,"distance_m":40.0,"closing_speed_mps":5.0,"ttc_s":8.00,"judge_level":0,"reason":"TTC_SAFE","warning_level":0,"input_source":"SIMULATOR"}
